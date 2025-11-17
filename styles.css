@@ -1,0 +1,17 @@
+.democrat {  
+    color: #0066ff;
+}
+
+.republican {
+    color: #ff0000;
+}
+
+.other-party {
+    color: #ffcc00;
+}
+
+footer {
+    text-align: center;
+    margin-top: 20px;
+
+}
